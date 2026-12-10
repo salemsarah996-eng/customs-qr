@@ -24,12 +24,17 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 6px;
+    gap: 2px;
     margin-bottom: 10px;
     flex-wrap: nowrap;
   }
-  .logos-bar img {
-    max-height: 105px;
+  .logos-bar img.logo-krg {
+    height: 112px;
+    width: auto;
+    object-fit: contain;
+  }
+  .logos-bar img.logo-iraq {
+    height: 126px;
     width: auto;
     object-fit: contain;
   }
@@ -50,8 +55,9 @@
   }
   .header-title .decl-no {
     color: blue;
-    font-size: 15px;
-    margin-top: 6px;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 8px;
   }
   .section-heading {
     color: blue;
@@ -130,8 +136,8 @@
 <div class="page-container">
 
   <div class="logos-bar">
-    <img src="index_files/image001.jpg" alt="شعار 1">
-    <img src="index_files/image002.jpg" alt="شعار 2">
+    <img src="index_files/image001.jpg" alt="شعار كمارك الاقليم" class="logo-krg">
+    <img src="index_files/image002.jpg" alt="شعار كمارك العراق" class="logo-iraq">
   </div>
 
   <div class="header-title">
