@@ -24,18 +24,18 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 24px;
-    margin-bottom: 12px;
-    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 10px;
+    flex-wrap: nowrap;
   }
   .logos-bar img {
-    max-height: 110px;
+    max-height: 105px;
     width: auto;
     object-fit: contain;
   }
   .header-title {
     text-align: center;
-    margin-bottom: 14px;
+    margin-bottom: 18px;
   }
   .header-title p {
     margin: 3px 0;
@@ -52,11 +52,6 @@
     color: blue;
     font-size: 15px;
     margin-top: 6px;
-  }
-  .divider {
-    border: 0;
-    border-top: 2px solid #111827;
-    margin: 14px 0 18px 0;
   }
   .section-heading {
     color: blue;
@@ -82,7 +77,7 @@
     word-break: break-word;
   }
   .field-box.seal-box {
-    border: 1px solid #000000;
+    border: 1px solid #BFBFBF;
   }
   .blue-bold {
     color: blue;
@@ -101,7 +96,7 @@
   }
   .items-table {
     width: 100%;
-    min-width: 620px;
+    min-width: 640px;
     border-collapse: collapse;
     text-align: center;
     font-size: 13px;
@@ -115,15 +110,19 @@
   }
   .items-table td {
     background-color: #F2F2F2;
-    padding: 8px 6px;
+    padding: 10px 6px;
     color: #111827;
     vertical-align: top;
+    height: auto;
+    overflow: visible;
   }
   .items-table td.goods-desc {
     text-align: center;
     font-family: "Arial", "Tahoma", sans-serif;
     color: #000000;
-    line-height: 1.5;
+    line-height: 1.55;
+    min-width: 170px;
+    white-space: normal;
   }
 </style>
 </head>
@@ -143,8 +142,6 @@
     <p class="sub-line">هذه النسخة الالكترونية للتصريحة الكمركية الصادرة من كمارك اقليم كوردستان - العراق</p>
     <p class="decl-no">رقم التصريحة: <span class="ltr-inline">8003614356954</span></p>
   </div>
-
-  <hr class="divider">
 
   <div class="section-heading">بيانات التصريحة</div>
 
